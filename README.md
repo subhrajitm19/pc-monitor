@@ -25,6 +25,8 @@
   <a href="SECURITY.md">Security</a>
 </p>
 
+https://github.com/user-attachments/assets/1fffce0d-4719-4590-a6d9-8e599255b00f
+
 <p align="center">
   <img src="docs/screenshots/phone-home.png" width="240" alt="Phone, Home: processor, graphics card and memory">
   <img src="docs/screenshots/phone-alerts.png" width="240" alt="Phone, Alerts: GPU hotter than usual, a program using more memory, a drive filling up">

@@ -1,63 +1,108 @@
+<p align="center"><img src="docs/images/logo.svg" width="112" alt="PC Monitor logo"></p>
 <h1 align="center">PC Monitor</h1>
 
-<p align="center">See how your Windows PC is doing, and control it, from your Android phone or tablet.<br>Works on your home Wi-Fi. No account and no cloud.</p>
+<p align="center">See how your Windows PC is doing, and control it, from your Android phone or tablet.<br>Works on your home Wi-Fi. No account, no cloud, no ads.</p>
 
 <p align="center">
-  <img src="docs/screenshots/phone-home.png" width="230" alt="Phone: processor, graphics card and memory at a glance">
-  <img src="docs/screenshots/phone-alerts.png" width="230" alt="Phone: smart alerts">
-  <img src="docs/screenshots/phone-programs.png" width="230" alt="Phone: running programs">
+  <a href="https://github.com/subhrajitm19/pc-monitor/actions/workflows/build.yml"><img src="https://github.com/subhrajitm19/pc-monitor/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
+  <img src="https://img.shields.io/badge/status-public_beta-5FC9BE" alt="Status: public beta">
+  <img src="https://img.shields.io/badge/PC-Windows_11-0E1218" alt="PC: Windows 11">
+  <img src="https://img.shields.io/badge/phone-Android_7.0+-0E1218" alt="Phone: Android 7.0 or newer">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0E1218" alt="License: MIT"></a>
 </p>
 
-> **Beta.** Most testing so far has been on simulated devices, plus use on one Windows 11 PC. Expect rough edges, and please [report what you find](../../issues).
+<p align="center">
+  <a href="https://github.com/subhrajitm19/pc-monitor/releases"><b>Download</b></a> ·
+  <a href="docs/INSTALL.md">Install</a> ·
+  <a href="docs/FEATURES.md">All features</a> ·
+  <a href="docs/TROUBLESHOOTING.md">Help</a> ·
+  <a href="SECURITY.md">Security</a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/phone-home.png" width="240" alt="Phone, Home: processor, graphics card and memory">
+  <img src="docs/screenshots/phone-alerts.png" width="240" alt="Phone, Alerts: GPU hotter than usual, a program using more memory, a drive filling up">
+  <img src="docs/screenshots/phone-trends.png" width="240" alt="Phone, Trends: this week compared with the week before">
+</p>
+
+> [!WARNING]
+> **This is a beta.** It has been used on one Windows 11 PC. Tablets, and many of the failure cases, have been tested only with simulated devices. Read [what to know first](#know-this-before-you-install), and please [report what you find](https://github.com/subhrajitm19/pc-monitor/issues/new/choose).
+
+## Contents
+
+[What it does](#what-it-does) · [Install](#install) · [Know this before you install](#know-this-before-you-install) · [How it works](#how-it-works) · [Known issues](#known-issues) · [Update or remove](#update-or-remove) · [Help and contributing](#help-and-contributing)
 
 ## What it does
 
-- **Live readings:** temperatures, load, memory, fans, power, drives and network, updated every second.
-- **Tap for the reason:** tap a card to see which programs are behind it, with a graph and every reading.
-- **Trends:** compare a day, week or month with the one before. See whether cooling got worse and when a drive could be full.
-- **Smart alerts:** the PC learns for 7 days what is normal, then tells you when something is not, why, and what can help.
-- **Gaming view:** notices when a game starts and shows six large readings. It only watches and changes nothing.
-- **Control:** end or pause a program, or put the PC to sleep, restart it or shut it down.
-- **On the PC too:** the same information on a page that opens only on that PC.
+| | |
+|---|---|
+| **Live readings** | Temperatures, load, memory, fans, power, drives and network, every second |
+| **The reason behind it** | Tap a card to see which programs are responsible, with a graph and every reading |
+| **Trends** | A day, week or month against the one before, a cooling check, and when a drive could be full |
+| **Smart alerts** | Learns for 7 days what is normal for your PC, then says what is not, why, and what can help |
+| **Games** | Notices when a game starts and shows six large readings. It only watches |
+| **Control** | End, pause or slow down a program. Sleep, restart or shut down the PC |
+| **Phone, tablet and PC** | One app for phones and tablets, a home screen widget, and a full page on the PC itself |
 
-<p align="center"><img src="docs/screenshots/pc-trends.png" width="760" alt="PC page: Trends"></p>
-<p align="center"><img src="docs/screenshots/tablet-home.png" width="760" alt="Tablet layout"></p>
+The complete list is in [All features](docs/FEATURES.md).
 
-<sub>The pictures show sample data.</sub>
+<p align="center"><img src="docs/screenshots/pc-overview.png" width="780" alt="The page on the PC: Overview, with the details of a drive open"></p>
+<p align="center"><img src="docs/screenshots/tablet-home.png" width="780" alt="Tablet layout"></p>
+<p align="center"><sub>All pictures show sample data.</sub></p>
 
-## Set up
+## Install
 
-You need a Windows 11 PC and an Android 7.0 or newer phone or tablet on the same Wi-Fi.
+You need a **Windows 11** PC with administrator rights, and a phone or tablet with **Android 7.0 or newer**, on the same Wi-Fi.
 
-1. **On the PC:** download the helper zip from [Releases](../../releases), extract it and double-click `Install.bat`. Choose **Yes** when Windows asks. It does the rest and closes.
-2. **On the phone:** download the APK from [Releases](../../releases) and open it. Android asks you to allow installing from your browser or file app.
-3. **Pair them:** open the app. It finds the PC and shows a 6-digit code, and the PC shows one too. If they match, tap **Codes match** on the phone and click **Yes** on the PC.
+1. **PC.** Download `PC-Monitor-helper-….zip` from [Releases](https://github.com/subhrajitm19/pc-monitor/releases), choose **Extract all**, and double-click `Install.bat` in the extracted folder. Choose **Yes** when Windows asks. The window does the rest and closes by itself.
+2. **Phone.** Download `PC-Monitor-….apk` from [Releases](https://github.com/subhrajitm19/pc-monitor/releases) and open it. Android asks you to allow installing from that app.
+3. **Pair.** Open PC Monitor and tap **Find my PC**. The phone and the PC show a 6-digit code. If they are the same, tap **Codes match** on the phone, then click **Yes** on the PC.
 
-If something still needs you, such as marking your home network as private, the PC page lists it under **Finish setting up**.
+Pictures, download checks and what to do when something is blocked: [step by step](docs/INSTALL.md).
 
-Away from home, the app can reach the PC over [Tailscale](https://tailscale.com) if both have it. This is optional.
+## Know this before you install
 
-## Is it safe?
+- **A paired phone can control your PC.** It can end programs and shut the PC down. Pair only phones you trust. You can switch these rights off, or remove a phone, on the PC page.
+- **The helper runs with full rights on your PC** (as SYSTEM), because Windows gives sensor readings and control only that way. It is all readable PowerShell and C# in [`pc-helper/`](pc-helper).
+- **Windows or Android may warn you.** The app is not from the Play Store, and the helper is not signed with a paid certificate. Download only from this repository's Releases page and [check the file](docs/INSTALL.md#check-your-downloads).
+- **Never forward its ports on your router.** To use it away from home, use [Tailscale](https://tailscale.com), which is optional.
+- **Processor temperature and fan speeds may need a driver.** [PawnIO](https://pawnio.eu) is separate and optional, and the PC page offers it.
+- **Anyone who can sign in to your PC** can open the PC page and read recent history. See [Known issues](#known-issues).
 
-The helper runs with full rights on your PC, and **every phone you pair can end programs and shut the PC down**. Pair only phones you trust, and click **Yes** only when the codes match.
+## How it works
 
-- The connection is encrypted, and the phone accepts only the PC it was paired with.
-- Each phone has its own key, and you can remove a phone at any time on the PC page.
-- Your readings stay on your PC and your paired phones. The helper sends them elsewhere only if you set up Telegram alerts yourself.
-- Never forward its ports on your router.
+```mermaid
+flowchart LR
+  A["Phone or tablet<br>PC Monitor app"] -- "Encrypted, on your Wi-Fi<br>or over Tailscale" --> B["PC Monitor helper<br>on your PC"]
+  B --> C["Windows and<br>LibreHardwareMonitor"]
+  D["Browser on the PC"] -- "This PC only" --> B
+```
 
-Read [SECURITY.md](SECURITY.md) for the details and known limits.
+The helper reads the sensors and gives readings only to paired phones. Your readings stay on your PC and your phones. There is no server of ours in between. The helper contacts others only to download the sensor library during setup, or if you set up Telegram messages yourself.
 
-## Remove it
+## Known issues
 
-Run `uninstall.ps1` from the helper zip in an administrator PowerShell, then uninstall the app. PawnIO, the optional sensor driver, is removed separately.
+- **Every Windows account on the PC can read** recent readings and the log of ended programs and power actions. Phone keys, trends and games are protected.
+- Quiet hours (23:00 to 08:00) can be switched on and off, but their times cannot be changed on a screen yet.
+- Alerts reach the phone up to about 15 minutes late while the app is closed.
+- Windows 10 has not been tried.
 
-## More
+The full list is in [Known issues](docs/KNOWN-ISSUES.md).
 
-- [Guide](docs/GUIDE.md): pairing, games, trends, alerts and the PC page
-- [What changed](RELEASE-NOTES.md)
-- [Build it yourself](docs/DEVELOPMENT.md)
+## Update or remove
 
-## License
+**Update:** run the new `Install.bat`, then open the new APK and choose **Update**. Phones stay paired, and history and settings are kept.
+**Remove:** see [Remove PC Monitor](docs/INSTALL.md#remove-pc-monitor).
 
-[MIT](LICENSE). It downloads or works with other software, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+## Help and contributing
+
+- Something does not work: [Troubleshooting](docs/TROUBLESHOOTING.md), then [open an issue](https://github.com/subhrajitm19/pc-monitor/issues/new/choose).
+- A security problem: do not open an issue. See [SECURITY.md](SECURITY.md).
+- Reports from other PCs, phones and tablets help most right now. To change code, start with [CONTRIBUTING.md](CONTRIBUTING.md).
+- [Guide](docs/GUIDE.md) · [What changed](RELEASE-NOTES.md) · [Build it yourself](docs/DEVELOPMENT.md)
+
+## Thanks and license
+
+Sensor readings come from [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor). The typeface is [Inter](https://rsms.me/inter/). PC Monitor is not connected with either project, nor with Microsoft, Google or Tailscale.
+
+[MIT license](LICENSE). Other software it uses is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

@@ -1,6 +1,6 @@
 # Guide
 
-How PC Monitor works once it is set up. To install it, see the [README](../README.md).
+How PC Monitor works once it is set up. To install it, see [Install](INSTALL.md). For a list of everything it does, see [All features](FEATURES.md).
 
 ## Pairing and installation details
 
@@ -43,3 +43,14 @@ In the app both are under **Activity**. On the PC page they are two items in the
 After installing, open http://localhost:8086/ on the PC (or the **PC Monitor settings** shortcut, or the tray icon). It has live readings, graphs of up to 24 hours, every sensor with its lowest and highest value, drives, all programs with what they use, games, an activity list you can download, and connection checks. Every card, reading, program and event can be clicked for details. A program can be ended or paused there: Windows itself then asks, and only after **Yes** does it happen. Press Ctrl+K to search for a page or action. The page shows which phones are connected and whether each came over Home Wi-Fi or Tailscale, and lets you pair a phone, remove all phones, set alert levels, and block phones from ending programs or shutting the PC down. A notice appears when a phone connects, and not again when it only switches between Wi-Fi and Tailscale. The app can change the notice and the alert levels; only the PC can change what phones are allowed to do.
 
 The page is served to the PC itself only, never to the network. Anyone signed in to that PC, or any program running on it, can open it and see the names of running programs and games. Because of that, ending or pausing a program there always needs a click in a Windows box, and parts of Windows are refused.
+
+## Telegram messages
+
+Optional, and off until you set it up. The helper then sends every event to your own Telegram bot: alerts, phones that connect, ended programs with their names, and a daily summary. These messages pass through Telegram's servers.
+
+1. In Telegram, make a bot with **@BotFather** and copy its token. Send your bot a message, and find your chat id.
+2. On the PC, open Notepad as administrator and open `C:\Program Files\PCMonitorHelper\config.json`.
+3. Fill in `telegramToken` and `telegramChatId`, between the quotes, and save.
+4. Restart the PC.
+
+Keep the token to yourself. Whoever has it can use your bot. The file can be read only by administrators.

@@ -1,0 +1,57 @@
+name: Something does not work
+description: A bug in the app, the helper or the setup
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please look at [Troubleshooting](https://github.com/subhrajitm19/pc-monitor/blob/main/docs/TROUBLESHOOTING.md) and [Known issues](https://github.com/subhrajitm19/pc-monitor/blob/main/docs/KNOWN-ISSUES.md) first.
+        **Everyone can read this issue.** Leave out names, addresses and codes.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the problem?
+      options: [Setup on the PC, Installing the app, Pairing or connecting, Phone app, Tablet app, Page on the PC, Alerts or trends, Something else]
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: A picture helps.
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: PC Monitor version
+      placeholder: "19.0"
+    validations: {required: true}
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version, processor and graphics card
+      placeholder: Windows 11 25H2, Ryzen 7 5700X3D, Radeon RX 6600
+    validations: {required: true}
+  - type: input
+    id: phone
+    attributes:
+      label: Phone or tablet, and Android version
+      placeholder: Pixel 9, Android 16
+  - type: dropdown
+    id: route
+    attributes:
+      label: Connection
+      options: [Home Wi-Fi, Tailscale, Not connected yet, Does not matter]
+  - type: textarea
+    id: log
+    attributes:
+      label: Setup log, for setup problems
+      description: From C:\Program Files\PCMonitorHelper\install.log. Check it for names first.
+      render: text

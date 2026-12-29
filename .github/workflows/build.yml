@@ -1,5 +1,7 @@
 name: build
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
 permissions:
   contents: read
 jobs:
@@ -14,3 +16,18 @@ jobs:
         with:
           name: pc-monitor-test-build
           path: app/out/
+  # The quick checks. The pairing and installer tests take longer and are run by hand: docs/DEVELOPMENT.md
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      CHROMIUM_PATH: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: cd app && python3 build_ui.py
+      - run: node tests/ui-smoke.cjs
+      - run: node tests/hostile-replies.cjs
+      - run: node tests/pc-page.cjs
+      - run: pwsh -NoProfile -File tests/trends.test.ps1
+      - run: pwsh -NoProfile -File tests/programs.test.ps1

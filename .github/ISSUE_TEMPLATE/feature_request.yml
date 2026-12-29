@@ -1,0 +1,22 @@
+name: Idea
+description: Something PC Monitor could do or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to achieve?
+    validations: {required: true}
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it now?
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options: [Phone, Tablet, Page on the PC, Setup, Everywhere]

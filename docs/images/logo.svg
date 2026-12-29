@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="PC Monitor">
+  <rect width="108" height="108" rx="25" fill="#0E1218"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M30,66 A28,28 0 1,1 78,66" stroke="#80AFFF" stroke-width="7"/>
+    <path d="M32,74 L45,74 L50,58 L58,80 L63,70 L76,70" stroke="#EAF1F8" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

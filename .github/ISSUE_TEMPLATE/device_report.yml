@@ -1,0 +1,37 @@
+name: It works (or not) on my devices
+description: Tell which PC, phone or tablet you tried
+labels: [device report]
+body:
+  - type: input
+    id: pc
+    attributes:
+      label: Windows version, processor and graphics card
+    validations: {required: true}
+  - type: input
+    id: phone
+    attributes:
+      label: Phone or tablet, and Android version
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: PC Monitor version
+      placeholder: "19.0"
+    validations: {required: true}
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What worked?
+      options:
+        - label: Setup on the PC
+        - label: Pairing
+        - label: Processor temperature
+        - label: Graphics card temperature
+        - label: Fan speeds
+        - label: Noticing a game
+        - label: Reconnecting after a pause
+        - label: Tailscale
+  - type: textarea
+    id: notes
+    attributes:
+      label: What did not work, or looked wrong?

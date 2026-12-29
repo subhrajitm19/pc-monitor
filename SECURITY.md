@@ -4,9 +4,11 @@
 
 Please do not open a public issue for a security problem. Use **Report a vulnerability** under the Security tab of this repository.
 
+This is a one-person project. Reports are read and answered as time allows, and fixes go into the newest version only.
+
 ## What to know before installing
 
-- The helper runs with SYSTEM rights and **can end programs and shut the PC down**. Every paired phone can do the same, so know which phones you pair.
+- The helper runs with SYSTEM rights and **can end programs and shut the PC down**. Every paired phone can do the same, unless you switch that off on the PC page, so know which phones you pair.
 - Every pairing needs **Yes** on the PC. Click it only when both codes match. After three unanswered or refused requests from one phone (six in total) the PC stops asking for up to 10 minutes. **Start pairing** on the PC page resets this. Programs on the PC itself cannot pair.
 - Anyone signed in to the PC can open its settings page, including the permission switches.
 - The page cannot install anything or change a network by itself. Marking a network as private needs **Yes** in a Windows box that names it. PawnIO is installed by the tray program with one fixed `winget` command, as the signed-in person, and Windows asks for permission. The sensor library is checked against its known fingerprint, file by file, before it is used.

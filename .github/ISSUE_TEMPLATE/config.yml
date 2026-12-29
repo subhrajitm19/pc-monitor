@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting
+    url: https://github.com/subhrajitm19/pc-monitor/blob/main/docs/TROUBLESHOOTING.md
+    about: Common problems with setup, pairing and readings.
+  - name: Security problem
+    url: https://github.com/subhrajitm19/pc-monitor/security/policy
+    about: Please do not open a public issue. This page says how to report it privately.

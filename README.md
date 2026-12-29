@@ -12,7 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/subhrajitm19/pc-monitor/releases"><b>Download</b></a> ·
+  <b>Download 19.0 beta:</b>
+  <a href="https://github.com/subhrajitm19/pc-monitor/releases/download/v19.0-beta.1/PC-Monitor-helper-19.0.zip"><b>1. For the PC (ZIP)</b></a> ·
+  <a href="https://github.com/subhrajitm19/pc-monitor/releases/download/v19.0-beta.1/PC-Monitor-19.0.apk"><b>2. For the phone or tablet (APK)</b></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/subhrajitm19/pc-monitor/releases">All releases</a> ·
   <a href="docs/INSTALL.md">Install</a> ·
   <a href="docs/FEATURES.md">All features</a> ·
   <a href="docs/TROUBLESHOOTING.md">Help</a> ·
@@ -55,8 +61,8 @@ The complete list is in [All features](docs/FEATURES.md).
 
 You need a **Windows 11** PC with administrator rights, and a phone or tablet with **Android 7.0 or newer**, on the same home network. The PC may use a cable.
 
-1. **PC.** Download `PC-Monitor-helper-….zip` (under **Assets**, not **Source code**) from [Releases](https://github.com/subhrajitm19/pc-monitor/releases), choose **Extract all**, and double-click `Install.bat` in the extracted folder. Choose **Yes** when Windows asks. The window does the rest and closes by itself.
-2. **Phone.** Download `PC-Monitor-….apk` from [Releases](https://github.com/subhrajitm19/pc-monitor/releases) and open it. Android asks you to allow installing from that app.
+1. **PC.** Download [`PC-Monitor-helper-19.0.zip`](https://github.com/subhrajitm19/pc-monitor/releases/download/v19.0-beta.1/PC-Monitor-helper-19.0.zip), choose **Extract all**, and double-click `Install.bat` in the extracted folder. Choose **Yes** when Windows asks. The window does the rest and closes by itself.
+2. **Phone.** Download [`PC-Monitor-19.0.apk`](https://github.com/subhrajitm19/pc-monitor/releases/download/v19.0-beta.1/PC-Monitor-19.0.apk) and open it. Android asks you to allow installing from that app.
 3. **Pair.** On the PC page that opened, choose **This is my home network** if it is listed, but only at home. Then open PC Monitor and tap **Find my PC**. The phone and the PC show a 6-digit code. If they are the same, tap **Codes match** on the phone, then click **Yes** on the PC.
 
 Pictures, download checks and what to do when something is blocked: [step by step](docs/INSTALL.md).

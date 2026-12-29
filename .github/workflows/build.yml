@@ -12,7 +12,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y aapt dalvik-exchange zipalign apksigner android-sdk-platform-23 default-jdk-headless zip
       - run: bash app/build.sh
       # A test build, signed with a throwaway key. Do not publish it as a release.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: pc-monitor-test-build
           path: app/out/

@@ -25,7 +25,7 @@
   <a href="SECURITY.md">Security</a>
 </p>
 
-https://github.com/user-attachments/assets/1c0a139a-7101-4912-93f9-1abe8980239f
+https://github.com/user-attachments/assets/71556b1b-60ce-4d32-ab87-985892710cfc
 
 <p align="center">
   <img src="docs/screenshots/phone-home.png" width="240" alt="Phone, Home: processor, graphics card and memory">

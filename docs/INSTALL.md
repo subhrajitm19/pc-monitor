@@ -69,7 +69,7 @@ You may also want to:
 
 ## Away from home (optional)
 
-Install [Tailscale](https://tailscale.com) on the PC and the phone and sign in to both with the same account. If you add Tailscale after PC Monitor, run `Install.bat` again so that the firewall lets it in. Do not forward ports on your router instead.
+With Tailscale on the PC and the phone, the app also works from mobile data or another Wi-Fi. Install Tailscale on the PC first, or run `Install.bat` again afterwards. All steps: [Use PC Monitor away from home](TAILSCALE.md).
 
 ## Check your downloads
 

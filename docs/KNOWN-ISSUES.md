@@ -10,10 +10,11 @@ For version 19.0, public beta.
 - **Remove all phones** ends their access, but the PC keeps the same certificate.
 - There has been no outside security audit. More in [SECURITY.md](../SECURITY.md).
 
-## Not tried on real devices yet
+## Not tried enough on real devices yet
 
-- Tablets. The layout was checked in a browser at many sizes.
+- Tablets of other sizes. One real tablet was tried; the rest were checked in a browser.
 - The PC page opening by itself after an update. This was changed last and checked only in simulation.
+- Tailscale away from home. The automatic tests cannot cover it, and its use with this version has not been recorded yet.
 - Windows 10, and more than one kind of PC.
 - Alert levels were tuned on made-up data, so some alerts may come too often or too late. **Fewer like this** helps, and reports are welcome.
 

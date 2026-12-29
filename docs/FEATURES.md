@@ -70,8 +70,16 @@ Everything in PC Monitor 19. What you see depends on what your PC reports. A rea
 - Encrypted. The phone accepts only the PC it was paired with
 - Each phone has its own key. Rename or remove phones on the PC, up to 10
 - Reconnects by itself after a pause, a network change or sleep
-- Home Wi-Fi, and Tailscale away from home
 - Last readings stay on screen while the PC is away
+
+## Away from home, with Tailscale
+
+- Reach the PC from mobile data or another Wi-Fi through [Tailscale](TAILSCALE.md), without opening ports on the router
+- **Auto** uses home Wi-Fi when it can and Tailscale when it cannot, or choose a route yourself
+- One pairing counts for both routes, and pairing over Tailscale is possible too
+- The app and the PC page show which route is used
+- Says when Tailscale is off, with a button to open it
+- The firewall opens to Tailscale only on its own adapter
 
 ## Tablets
 

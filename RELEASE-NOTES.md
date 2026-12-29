@@ -30,7 +30,7 @@ Good to know
 - If phones could connect before and the new version cannot set up encryption, the installer brings the earlier version back.
 - If the PC loses power during an update, run Install.bat again.
 - To go back to 18: run 18's Install.bat, uninstall the app, install 18 and pair once.
-- Tests: `tests/installer/run.sh` and `tests/programs.test.ps1` are new. They use stand-ins for Windows, and PowerShell 7 on Linux. `tests/tablet.cjs` and `tests/phones-same.cjs` are new and use a browser. Version 19.0 is a public beta. It has been used on one Windows 11 PC. It has not been tried on a real tablet, and the page that opens after an update was checked only in simulation.
+- Tests: `tests/installer/run.sh` and `tests/programs.test.ps1` are new. They use stand-ins for Windows, and PowerShell 7 on Linux. `tests/tablet.cjs` and `tests/phones-same.cjs` are new and use a browser. Version 19.0 is a public beta. It has been tried on one person's Windows 11 PC, phone and tablet. The page that opens after an update was checked only in simulation.
 
 # PC Monitor 18.0 - trends, smart alerts and a connection that comes back by itself
 

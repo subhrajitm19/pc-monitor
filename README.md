@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/logo.svg" width="112" alt="PC Monitor logo"></p>
 <h1 align="center">PC Monitor</h1>
 
-<p align="center">See how your Windows PC is doing, and control it, from your Android phone or tablet.<br>Works on your home Wi-Fi. No account, no cloud, no ads.</p>
+<p align="center">See how your Windows PC is doing, and control it, from your Android phone or tablet.<br>On your home Wi-Fi, or from anywhere with Tailscale. No PC Monitor account, no cloud, no ads.</p>
 
 <p align="center">
   <a href="https://github.com/subhrajitm19/pc-monitor/actions/workflows/build.yml"><img src="https://github.com/subhrajitm19/pc-monitor/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
@@ -26,11 +26,11 @@
 </p>
 
 > [!WARNING]
-> **This is a beta.** It has been used on one Windows 11 PC. Tablets, and many of the failure cases, have been tested only with simulated devices. Read [what to know first](#know-this-before-you-install), and please [report what you find](https://github.com/subhrajitm19/pc-monitor/issues/new/choose).
+> **This is a beta.** It has been tried on one person's Windows 11 PC, phone and tablet. Other hardware, and many of the failure cases, have been tested only in simulation. Read [what to know first](#know-this-before-you-install), and please [report what you find](https://github.com/subhrajitm19/pc-monitor/issues/new/choose).
 
 ## Contents
 
-[What it does](#what-it-does) · [Install](#install) · [Know this before you install](#know-this-before-you-install) · [How it works](#how-it-works) · [Known issues](#known-issues) · [Update or remove](#update-or-remove) · [Help and contributing](#help-and-contributing)
+[What it does](#what-it-does) · [Install](#install) · [Know this before you install](#know-this-before-you-install) · [Away from home](#away-from-home-with-tailscale) · [How it works](#how-it-works) · [Known issues](#known-issues) · [Update or remove](#update-or-remove) · [Help and contributing](#help-and-contributing)
 
 ## What it does
 
@@ -41,6 +41,7 @@
 | **Trends** | A day, week or month against the one before, a cooling check, and when a drive could be full |
 | **Smart alerts** | Learns for 7 days what is normal for your PC, then says what is not, why, and what can help |
 | **Games** | Notices when a game starts and shows six large readings. It only watches |
+| **At home and away** | Home Wi-Fi, and [Tailscale](docs/TAILSCALE.md) when you are out. The app switches by itself |
 | **Control** | End, pause or slow down a program. Sleep, restart or shut down the PC |
 | **Phone, tablet and PC** | One app for phones and tablets, a home screen widget, and a full page on the PC itself |
 
@@ -65,9 +66,19 @@ Pictures, download checks and what to do when something is blocked: [step by ste
 - **A paired phone can control your PC.** It can end programs and shut the PC down. Pair only phones you trust. You can switch these rights off, or remove a phone, on the PC page.
 - **The helper runs with full rights on your PC** (as SYSTEM), because Windows gives sensor readings and control only that way. It is all readable PowerShell and C# in [`pc-helper/`](pc-helper).
 - **Windows or Android may warn you.** The app is not from the Play Store, and the helper is not signed with a paid certificate. Download only from this repository's Releases page and [check the file](docs/INSTALL.md#check-your-downloads).
-- **Never forward its ports on your router.** To use it away from home, use [Tailscale](https://tailscale.com), which is optional.
+- **Never forward its ports on your router.** To use it away from home, use [Tailscale](#away-from-home-with-tailscale).
 - **Processor temperature and fan speeds may need a driver.** [PawnIO](https://pawnio.eu) is separate and optional, and the PC page offers it.
 - **Anyone who can sign in to your PC** can open the PC page and read recent history. See [Known issues](#known-issues).
+
+## Away from home, with Tailscale
+
+Reach your PC from mobile data or any other Wi-Fi, without opening anything on your router. [Tailscale](https://tailscale.com) is a separate app that joins your own devices into one private network. It is optional.
+
+1. Install Tailscale on the PC and on the phone or tablet, and sign in to both with the **same account**.
+2. Run `Install.bat` on the PC, again if PC Monitor was already installed, so that the firewall lets Tailscale in.
+3. Pair at home as usual. The app learns both routes. On **Auto** it uses home Wi-Fi when it can and Tailscale when it cannot.
+
+Everything works as at home, and only paired phones get in. Already paired, or something does not connect? See [Use PC Monitor away from home](docs/TAILSCALE.md).
 
 ## How it works
 

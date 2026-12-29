@@ -35,7 +35,7 @@ The setup writes what it did to `C:\Program Files\PCMonitorHelper\install.log`.
 | **Click No on your PC** (codes differ) | Check that you are on your own Wi-Fi before you try again. |
 | **Check the time** | Turn on automatic time on both. |
 | **The encrypted connection failed** | Run `Install.bat` again. If security software inspects HTTPS, exclude the PC Monitor port there (8088, 8098 or 8108). |
-| **Can't reach your PC** | It may be asleep or off. The app reconnects by itself. Away from home, turn Tailscale on. |
+| **Can't reach your PC** | It may be asleep or off. The app reconnects by itself. Away from home, turn Tailscale on. More in [Tailscale](TAILSCALE.md#it-does-not-connect). |
 
 ## Readings
 

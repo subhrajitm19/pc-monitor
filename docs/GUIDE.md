@@ -5,7 +5,7 @@ How PC Monitor works once it is set up. To install it, see [Install](INSTALL.md)
 ## Pairing and installation details
 
 To pair another phone later, or after removing phones, tap **Find my PC** in the app, compare the codes, tap **Codes match** and click **Yes** on the PC. The PC must be unlocked and signed in to show the box. If nobody answers, try again at once; after **No**, wait a minute. Updating the helper keeps your phone paired, and if the PC's address changes the app finds it again.
-If the PC and phone both have Tailscale switched on, the phone can also find the PC from another network. Press **Start pairing** on the PC's settings page first: it lets phones find the PC over Tailscale for 10 minutes. A new install does this by itself. Pairing on home Wi-Fi does not need it.
+For use away from home, see [Tailscale](TAILSCALE.md). If the PC and phone both have Tailscale switched on, the phone can also find the PC from another network. Press **Start pairing** on the PC's settings page first: it lets phones find the PC over Tailscale for 10 minutes. A new install does this by itself. Pairing on home Wi-Fi does not need it.
 
 The helper installs to `C:\Program Files\PCMonitorHelper`, runs at startup as a scheduled task under SYSTEM and listens on port 8088 for phones (8098 or 8108 if another program uses it). Its settings page is on port 8086, for this PC only.
 Each version is in its own `app-...` folder there; settings, phones and history are beside it and are kept. `install.log` there tells what the setup did. If you install Tailscale later, run `Install.bat` again so that the firewall lets it in.

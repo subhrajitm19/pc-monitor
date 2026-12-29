@@ -1,0 +1,12 @@
+app/obj/
+app/out/
+app/assets/
+*.jks
+*.keystore
+*.apk
+*.apk.idsig
+key.txt
+config.json
+__pycache__/
+preview/
+node_modules/

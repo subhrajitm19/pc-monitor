@@ -1,0 +1,26 @@
+# Security
+
+## Report a problem
+
+Please do not open a public issue for a security problem. Use **Report a vulnerability** under the Security tab of this repository.
+
+## What to know before installing
+
+- The helper runs with SYSTEM rights and **can end programs and shut the PC down**. Every paired phone can do the same, so know which phones you pair.
+- Every pairing needs **Yes** on the PC. Click it only when both codes match. After three unanswered or refused requests from one phone (six in total) the PC stops asking for up to 10 minutes. **Start pairing** on the PC page resets this. Programs on the PC itself cannot pair.
+- Anyone signed in to the PC can open its settings page, including the permission switches.
+- The page cannot install anything or change a network by itself. Marking a network as private needs **Yes** in a Windows box that names it. PawnIO is installed by the tray program with one fixed `winget` command, as the signed-in person, and Windows asks for permission. The sensor library is checked against its known fingerprint, file by file, before it is used.
+- Traffic is encrypted with HTTPS, by Windows itself, with a certificate made on your PC. The phone remembers that certificate when it pairs and refuses any other. The 6-digit code depends on it, so someone in between causes different codes.
+- Every phone makes its own key and sends it once, encrypted, after both sides have confirmed. Android's key storage keeps it. If that storage does not work, the app's private storage is used and Settings says so. Every request is also signed with it, and old or repeated requests are refused.
+- **Remove** on the PC page ends one phone's access at its next request. **Remove all phones** ends it for all. The certificate stays the same.
+- Up to 10 phones can be paired.
+- While games are noticed (the standard), every paired phone can see which game is running, its play time and the last session, and can change the list of games, their names and their alert levels. The PC keeps the games and the last 20 sessions in a folder only administrators can open, and shows them on its settings page. **Clear** in Activity erases the sessions. Switching Games off on the PC turns it off for every phone.
+- For 30 days after an update from 16.1 or older, apps that are not updated can still connect the old way: signed, but **not encrypted**, with one key they all share. That ends early when you press **Finish now** or remove any phone. A new install never allows it.
+- Not protected against: someone with administrator rights on the PC, anyone signed in to the PC opening the settings page, someone using your unlocked phone, and confirming without comparing the codes.
+- The installer opens the encrypted port only to the local subnet on Private networks and to the Tailscale adapter. **Never forward these ports on your router.** Security software that inspects HTTPS replaces the certificate, and then the phone refuses to connect: exclude the PC Monitor port there.
+
+## Known limits
+
+- The PC keeps recent readings (`history.json`) and a log of ended programs and power actions (`kill.log`) in `C:\Program Files\PCMonitorHelper`. Every Windows account on that PC can read them. Trends, games and phone keys are in a folder only administrators can open.
+- The helper accepts connections from private home addresses and the Tailscale range. The firewall rules the installer makes are what limit this to your own network, so keep the Windows firewall on.
+- PC Monitor has not had an outside security audit.

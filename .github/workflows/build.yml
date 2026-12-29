@@ -1,0 +1,16 @@
+name: build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y aapt dalvik-exchange zipalign apksigner android-sdk-platform-23 default-jdk-headless zip
+      - run: bash app/build.sh
+      # A test build, signed with a throwaway key. Do not publish it as a release.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pc-monitor-test-build
+          path: app/out/

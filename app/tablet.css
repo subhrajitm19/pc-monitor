@@ -1,0 +1,52 @@
+
+/* 19: tablets. html.lt-big: 600 wide and 540 high or more. html.lt-two: room for a list and its detail. Phones, also on their side, have neither. */
+#side[hidden]{display:none}
+.lt-big :is(#host,#device,.gauge+small,.row .n small,.row .v small,.process-row .v small,.er small,.stat small,.gset small,.session small,.offer small,.instrument-title p,.sensor-metric span,.reading-label,.summary-grid small,.section-label>span,.detail-toggle,.connection-state,.profile-heading small,.trend-summary,.trend-summary span,.trend-time,.chart-readout,.history-source,.history-toolbar p,.field-caption,.field-help,.axis,.axis span,.new,.memory-mini,.extra-sensors .row .n small,.unavailable,.history-events .row .n small,.count,.cores small,.ram-insights p,.ram-insights span,.t-n small,.t-v small,.grow small,.end-value small,.sw small,.form-note,.note){font-size:13px}
+.lt-big :is(.axis,.axis span,.chart-readout,.trend-time,.trend-summary,.trend-summary span,.count,.new,.sensor-metric span,.reading-label,.instrument-title p,.connection-state,.summary-grid small,.system-name small,.health-state,.proc-count,.proc-state,.core-grid span,nav button){font-size:12px!important}
+.lt-big :is(.row .n,.process-row .pname,.grow b,.play b,.t-n b,.er>span,.sw,.line-open b,.history-events .row .n){font-size:15px}.lt-big :is(.t-n b,.sw,.er) small{font-weight:400}
+.lt-big .tag{min-height:48px;font-size:15px!important}.lt-big .tag small{font-size:13px!important}.lt-big :is(.f,.fld){font-size:14px!important}
+.lt-big :is(#back,.mv){width:44px}.lt-big #host{min-height:44px;font-size:13px}.lt-big :is(.view-control button,.section-label .view-control button,.section-label .plain){min-height:44px}.lt-big .section-label .plain{margin:-8px 0}
+.lt-big .instrument :is(.sensor-metric,.hotspot .sensor-metric){min-height:40px}.lt-big :is(.er,.reads button,.play,.since,.t-pr,.gh){min-height:48px}.lt-big :is(.er,.reads button){min-height:52px}.lt-big .er.tall{min-height:62px}.lt-big .core-grid button{min-height:58px}.lt-two .core-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.lt-big button{min-width:44px}
+.lt-big .since{padding-top:4px}.lt-big .sw input[type=checkbox]{margin:0}
+.lt-big .detail-page{max-width:760px}.lt-tab #form{grid-template-columns:minmax(0,1fr)}
+.setcol{display:contents}
+/* Any number of columns: no line that belongs to one of them. */
+.lt-big .reads button{border-top:0;padding:6px 0}
+/* Gaming on a stand: large readings, as high as fitTiles() finds room for. Label, number and small line start at the same height. */
+.lt-big .game-tiles .tile{min-height:var(--tile,136px);display:flex;flex-direction:column}.lt-big .game-tiles .tile>*{flex:none}.lt-big .game-tiles .tile span{font-size:14px}.lt-big .game-tiles .tile canvas{flex:1 1 30px;min-height:0;max-height:84px;margin-top:auto}.lt-big .game-tiles .tile .gauge{margin-top:auto;margin-bottom:4px}
+.lt-big .game-tiles.low .tile{padding:9px 12px}.lt-big .game-tiles.low .tile canvas{flex-basis:22px}
+.lt-big .game-tiles.tall .tile strong{font-size:56px;letter-spacing:-2.4px}
+
+.lt-two body{display:grid;grid-template-columns:minmax(18px,1fr) minmax(0,1400px) minmax(18px,1fr);grid-template-rows:auto auto auto auto auto minmax(0,1fr) auto auto}
+.lt-two.lt-split body{grid-template-columns:minmax(18px,1fr) clamp(320px,38%,440px) 16px minmax(0,760px) minmax(18px,1fr)}
+.lt-two header,.lt-two #tools:not([hidden]){display:contents}
+.lt-two .top{grid-area:1/2/2/-2;min-width:0;padding:12px 0 8px}.lt-two .top h1{line-height:1.25}
+.lt-two .top>div:first-of-type{flex:1;min-width:0}
+.lt-two #ptab{grid-area:1/2/2/-2;width:320px;justify-self:end;align-self:center;margin-right:60px;padding-top:4px}.lt-two #ptab:empty{display:none}.lt-two #ptab .view-control button{flex:1;font-size:14px;padding:0 8px}
+.lt-two.lt-seg .top>div:first-of-type{padding-right:334px}
+.lt-two #seg{grid-area:2/2/3/-2;margin:0 0 8px}.lt-two #pausebar{grid-area:3/1/4/-1;margin:2px 18px 10px}
+.lt-two #search{grid-area:4/2/5/3;margin:4px 0 8px}.lt-two #chips{grid-area:5/2/6/3;padding-bottom:8px;min-width:0}
+.lt-two #main{grid-area:6/2/7/-2;padding:6px 4px 24px;margin:0 -4px;min-width:0}
+.lt-two.lt-split #main{grid-column:2/3}
+.lt-two #side{grid-area:4/4/8/5;min-width:0;overflow-y:auto;overscroll-behavior:contain;padding:4px 4px 24px;margin:0 -4px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.lt-two #side .detail-page,.lt-two #side .t18{max-width:760px;margin:0;gap:12px}
+.lt-two #phone-actions{grid-area:7/1/8/-1}.lt-two nav{grid-area:8/1/9/-1}
+.lt-two .dashboard14{max-width:none}
+/* The bar for several programs belongs to the list, under it. */
+.lt-two #bar{position:static;grid-area:7/2/8/3;margin:0 0 10px;max-width:none;transform:none;transition:none}.lt-two #bar:not(.in){display:none}.lt-two body.selecting #main{padding-bottom:12px}
+.lt-two #toast{left:auto;right:24px;width:min(420px,calc(100vw - 48px));margin:0}
+.lt-two .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.lt-two .cols>div{display:grid;gap:12px;min-width:0}.lt-two .cols>div>*{min-width:0}
+.lt-two #main .detail-page{max-width:1400px}
+.lt-two .issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}.lt-two .issues .tag:only-child{grid-column:1/-1}
+.lt-two #form{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.lt-two .setcol{display:grid;gap:12px;min-width:0}
+.lt-two .connection-profile{display:block}.lt-two .connection-profile .profile-heading{display:flex}.lt-two .connection-profile .profile-input .f{padding:8px 0 0!important}.lt-two .connection-card .field-help{padding-left:0}
+/* What is open beside the list. */
+.lt-big .process-row.cur,.t18 .t-row.on{background:color-mix(in srgb,var(--pri) 13%,transparent);box-shadow:inset 3px 0 var(--pri)}
+.lt-two .process-list,.lt-two.lt-split #main .t18>.t-list{padding:0;overflow:hidden}.lt-two .process-list .row{padding-left:12px;padding-right:12px}.lt-two.lt-split #main .t-list>.t-row{padding-left:13px;padding-right:13px}
+.lt-two #side .t-row.on{background:none;box-shadow:none}.lt-two .t-list>.t-row:focus-visible,.lt-two .process-list>.row:focus-visible{outline-offset:-3px;border-radius:12px}
+.side-head{font-size:18px;font-weight:650;letter-spacing:-.3px}.lt-two .program{padding:16px}.lt-two .program .detail-toggle{width:100%;margin:0;border-top:0}
+.most-row{gap:12px;cursor:pointer}.most-row .what{flex:none;width:42px;color:var(--dim);font-size:13px}.most-row .n{font-weight:600}
+.lt-two #side .t-whd .t-n h2{font-size:18px}
+body.stale #side{opacity:.55;transition:opacity .2s}
+@media(min-width:900px){.lt-two .top{padding-top:16px}.lt-two #toast{bottom:24px}}
+@media(max-height:759px){.lt-big .game .system-panel{padding-top:10px;padding-bottom:10px}}

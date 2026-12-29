@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="in.subhrajit.pcmonitor" android:versionCode="40" android:versionName="19.0">
+  <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <!-- To ask the PC again at once when Wi-Fi or a VPN comes back. -->
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <!-- Android hides other apps unless they are named here. Needed to open Tailscale. -->
+  <queries><package android:name="com.tailscale.ipn"/></queries>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <application android:label="PC Monitor" android:icon="@drawable/icon" android:usesCleartextTraffic="true" android:allowBackup="false" android:theme="@style/App">
+    <activity android:name=".MainActivity" android:launchMode="singleTask" android:exported="true" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboard|keyboardHidden|navigation|uiMode|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+      <service android:name=".NotifyJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
+      <receiver android:name=".Widget" android:exported="false">
+        <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+        <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info"/>
+      </receiver>
+    </application>
+</manifest>

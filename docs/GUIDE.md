@@ -1,0 +1,45 @@
+# Guide
+
+How PC Monitor works once it is set up. To install it, see the [README](../README.md).
+
+## Pairing and installation details
+
+To pair another phone later, or after removing phones, tap **Find my PC** in the app, compare the codes, tap **Codes match** and click **Yes** on the PC. The PC must be unlocked and signed in to show the box. If nobody answers, try again at once; after **No**, wait a minute. Updating the helper keeps your phone paired, and if the PC's address changes the app finds it again.
+If the PC and phone both have Tailscale switched on, the phone can also find the PC from another network. Press **Start pairing** on the PC's settings page first: it lets phones find the PC over Tailscale for 10 minutes. A new install does this by itself. Pairing on home Wi-Fi does not need it.
+
+The helper installs to `C:\Program Files\PCMonitorHelper`, runs at startup as a scheduled task under SYSTEM and listens on port 8088 for phones (8098 or 8108 if another program uses it). Its settings page is on port 8086, for this PC only.
+Each version is in its own `app-...` folder there; settings, phones and history are beside it and are kept. `install.log` there tells what the setup did. If you install Tailscale later, run `Install.bat` again so that the firewall lets it in.
+To remove everything, run `uninstall.ps1` in an administrator PowerShell. PawnIO, if installed, is removed separately.
+
+**Find my PC** checks the other addresses in the phone's local /24 network on ports 8088, 8098, 8108 and, for older helpers, 8086. It sends no key while searching. Over Tailscale, during those 10 minutes the helper connects to the Android devices on your tailnet on port 8087, where the app is listening.
+
+## Home and games
+
+**Edit** on Home changes the view you are looking at: move cards with the arrows, hide them with their switch, and add up to 8 pinned readings that stay at the top of every view.
+
+Noticing games is on when you install or update. Switch it off under **Settings > Games** in the app or **Notice games** on the PC page; while it is off the PC does not look for games. When it is on:
+
+- The PC notices games from Steam, Xbox, Epic, GOG, EA, Riot and Ubisoft folders. For any other game, switch it on under **Programs > Games** in the app or **Games** on the PC page. A program that keeps the graphics card busy for a while is asked about once.
+- The Gaming view shows six large readings and opens by itself when a game starts. A view you pick by hand stays until the game ends. Turned sideways, the view fills the screen.
+- Each game can have its own name and its own GPU and CPU alert levels, which count only while it runs.
+- When a game ends you get its play time and highest temperatures.
+
+It only watches. It does not measure frame rates, change anything about the game or the PC, or open the game's files.
+
+## Trends and alerts
+
+In the app both are under **Activity**. On the PC page they are two items in the menu.
+
+- Everything is worked out on the PC itself, from readings it takes every 30 seconds. Nothing is sent to anyone else.
+- The PC keeps hourly numbers for 90 days and daily ones for about a year, in a folder only administrators can open. Hours that the PC was off are gaps, not zeros.
+- A comparison starts when both periods have enough readings, and says when that will be. Learning takes 7 days on which the PC was on for an hour or more.
+- One problem gives one alert, and one more when it is over. **Fewer like this** makes that kind of alert rarer for that part or program; a second press stops it. Both can be undone under **Alert settings**.
+- Alert settings: all smart alerts on or off, few, normal or more, a switch per kind, quiet hours (23:00 to 08:00) and a summary on Sunday at 19:00. The switches are shared by the PC and all phones.
+- **Few** sends orange alerts only. A drive forecast is blue, and orange when the date is within two weeks. It is an estimate from the last 30 days. "Fan stopped" needs a PC that reports its fans.
+- **Clear** in Activity on the PC page erases trends and alerts too, and learning starts again. Settings stay.
+
+## Settings on the PC
+
+After installing, open http://localhost:8086/ on the PC (or the **PC Monitor settings** shortcut, or the tray icon). It has live readings, graphs of up to 24 hours, every sensor with its lowest and highest value, drives, all programs with what they use, games, an activity list you can download, and connection checks. Every card, reading, program and event can be clicked for details. A program can be ended or paused there: Windows itself then asks, and only after **Yes** does it happen. Press Ctrl+K to search for a page or action. The page shows which phones are connected and whether each came over Home Wi-Fi or Tailscale, and lets you pair a phone, remove all phones, set alert levels, and block phones from ending programs or shutting the PC down. A notice appears when a phone connects, and not again when it only switches between Wi-Fi and Tailscale. The app can change the notice and the alert levels; only the PC can change what phones are allowed to do.
+
+The page is served to the PC itself only, never to the network. Anyone signed in to that PC, or any program running on it, can open it and see the names of running programs and games. Because of that, ending or pausing a program there always needs a click in a Windows box, and parts of Windows are refused.

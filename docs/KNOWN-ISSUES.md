@@ -4,8 +4,9 @@ For version 19.0, public beta.
 
 ## Security and privacy
 
-- **Every Windows account on the PC can read two files** in `C:\Program Files\PCMonitorHelper`: `history.json` (readings and events of the last 24 hours) and `kill.log` (ended programs and power actions, with the name and address of the phone). Settings, phone keys, trends and games are protected. If you share the PC with people who should not see this, wait for a version that changes it.
-- Anyone signed in to the PC can open the PC page, including its permission switches.
+- **Every Windows account on the PC can read these files** in `C:\Program Files\PCMonitorHelper`: `history.json` (readings of the last 24 hours and the last 100 events), `kill.log` and `kill.log.old` (ended, paused and changed programs and power actions, with the name and address of the phone), `paired.txt` (address of the phone paired last) and `install.log`. Settings, phone keys, trends and games are protected. If you share the PC with people who should not see this, wait for a version that changes it.
+- Anyone signed in to the PC can open the PC page, change its permission switches and approve a new phone.
+- A phone that may manage programs can also end parts of Windows. The app warns first, but does not refuse. The PC page does refuse.
 - With games on, every paired phone can see game names and play times.
 - **Remove all phones** ends their access, but the PC keeps the same certificate.
 - There has been no outside security audit. More in [SECURITY.md](../SECURITY.md).

@@ -14,13 +14,15 @@ Windows 10 has not been tried.
 
 ## 1. Set up the PC
 
-1. Open [Releases](https://github.com/subhrajitm19/pc-monitor/releases) and download `PC-Monitor-helper-….zip`.
+1. Open [Releases](https://github.com/subhrajitm19/pc-monitor/releases) and download `PC-Monitor-helper-….zip`. It is under **Assets**. Do not take **Source code**.
 2. Right-click the ZIP and choose **Extract all**. Do not run it from inside the ZIP.
 3. Open the extracted folder and double-click **Install.bat**.
 4. Windows asks whether Windows PowerShell may make changes. Choose **Yes**.
 5. Wait. There is nothing to press. The window closes by itself, and the PC Monitor page opens in your browser.
 
 If Windows shows a blue **Windows protected your PC** box first, that is because the file is new and not signed with a paid certificate. [Check your download](#check-your-downloads), then choose **More info** and **Run anyway**.
+
+If there is no **Run anyway**, Windows **Smart App Control** may be blocking the file. PC Monitor is not signed, so it cannot be installed while that is on. Turning it off lowers protection for the whole PC, and some Windows versions cannot turn it on again without a reinstall. If you are unsure, leave it on and do not install PC Monitor.
 
 **What the setup does:**
 
@@ -42,11 +44,12 @@ If Windows shows a blue **Windows protected your PC** box first, that is because
 
 <img src="screenshots/phone-pairing.png" width="260" align="right" alt="The app shows a 6-digit code and asks whether the PC shows the same">
 
-1. Unlock the PC and stay signed in.
-2. Open PC Monitor on the phone and tap **Find my PC**.
-3. The phone and the PC each show a 6-digit code. **Compare them.**
-4. If they are the same, tap **Codes match** on the phone.
-5. Click **Yes** on the PC.
+1. On the PC page (http://localhost:8086), choose **This is my home network** if it is listed, and **Yes** when Windows asks. Do this only at home. Without it, the phone cannot find the PC.
+2. Keep the PC unlocked and signed in.
+3. Open PC Monitor on the phone and tap **Find my PC**.
+4. The phone and the PC each show a 6-digit code. **Compare them.**
+5. If they are the same, tap **Codes match** on the phone.
+6. Click **Yes** on the PC.
 
 If the codes differ, tap **They are different** and click **No**. Another device may be in between.
 
@@ -56,10 +59,9 @@ You do this once for each phone or tablet, up to 10.
 
 ## 4. Finish setting up
 
-The PC page (http://localhost:8086) lists anything left to do under **Finish setting up**. Each is your choice.
+The PC page lists anything left to do under **Finish setting up**.
 
-- **This is my home network.** Phones can reach the PC only on a network that Windows treats as private. Do this only at home.
-- **Install PawnIO.** A separate open source driver that some PCs need for processor temperature and fan speeds. You may have to restart.
+- **Install PawnIO** is your choice. It is a separate open source driver that some PCs need for processor temperature and fan speeds. You may have to restart.
 
 You may also want to:
 
@@ -79,7 +81,7 @@ Each release has a `SHA256SUMS.txt`. In PowerShell, in the folder with your down
 Get-FileHash .\PC-Monitor-* -Algorithm SHA256
 ```
 
-The values must be the same as in `SHA256SUMS.txt`. The app is always signed with the same key. Its certificate has this SHA-256:
+The values must be the same as in `SHA256SUMS.txt`. Capital or small letters make no difference. The app is always signed with the same key. Its certificate has this SHA-256:
 
 ```
 05abb74521588a1cc8dd38b0903a03be9dadc3508bc3e08eafca2bbac57dac7d
@@ -96,8 +98,8 @@ Phones stay paired, and history, games and settings are kept. If the new helper 
 
 ## Remove PC Monitor
 
-1. On the PC, open the extracted helper folder. In the Start menu, type `PowerShell`, right-click **Windows PowerShell** and choose **Run as administrator**.
-2. Run this, with the path of your folder:
+1. On the PC, open the extracted helper folder. If you no longer have it, download and extract the helper ZIP again. Right-click `uninstall.ps1` and choose **Copy as path**. In the Start menu, type `PowerShell`, right-click **Windows PowerShell** and choose **Run as administrator**.
+2. Type the first part of this line, then paste the path, and press Enter:
 
    ```powershell
    powershell -ExecutionPolicy Bypass -File "C:\path\to\the\folder\uninstall.ps1"

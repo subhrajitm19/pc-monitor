@@ -29,7 +29,7 @@ Never share or commit the key/password. Android requires the original signing ce
 
 ## Tests
 
-Browser previews use the exact production HTML with a synthetic native bridge or mock local helper API; they do not contact a real PC. Run `(cd app && python3 build_ui.py)` then run tests from the project root with Playwright and Chromium available:
+Browser previews use the exact production HTML with a synthetic native bridge or mock local helper API; they do not contact a real PC. Run `(cd app && python3 build_ui.py)` then run tests from the project root with Chromium available. Once, in the project root, get Playwright: `npm install --no-save --ignore-scripts playwright@1.56.1`. The `.ps1` tests need PowerShell 7 (`pwsh`).
 
 ```bash
 CHROMIUM_PATH=/path/to/chromium node tests/ui-smoke.cjs

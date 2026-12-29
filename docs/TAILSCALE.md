@@ -24,7 +24,7 @@ Everything that works at home: live readings, trends, alerts, programs, games an
    - **Phone that was paired before you had Tailscale:** on the PC page, press **Start pairing**. In the app, open **Settings** and tap **Find my PC** within 10 minutes. The app recognises your PC, so there is no new code.
 5. **Check it:** switch Wi-Fi off on the phone. The line under the title should change to **Tailscale · Live**.
 
-You can also type the address yourself: in the app, **Settings > Connection > Tailscale**. It starts with `100.` and is on the PC page under Settings.
+You can also type the address yourself: in the app, **Settings > Connection > Tailscale**. It starts with `100.` and is on the PC page under Settings. Then press **Save phone settings** (on a tablet, **Save tablet settings**).
 
 ### Pair without being on the home Wi-Fi
 

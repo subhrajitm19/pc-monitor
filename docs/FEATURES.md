@@ -16,10 +16,12 @@ Everything in PC Monitor 19. What you see depends on what your PC reports. A rea
 ## Home, your way
 
 - Three views: **Detail** with everything, **Glance** for a quick look, **Gaming** with six large readings
-- Tap any card to see the programs behind it, a graph of 1 or 24 hours, and all its readings
-- **Edit** moves and hides cards for each view, and pins up to 8 readings on top
+- Tap a card to see the programs behind it, a graph and its readings. Processor, graphics card, memory and network have graphs of 1 and 24 hours
+- A status line names what needs attention, and a **Since** row says what happened while you were away
+- **Edit** moves and hides cards for each view, and pins up to 8 readings on top of Detail and Glance
 - Five accent colours and a pure black background
-- Home screen **widget**
+- Home screen **widget** with a refresh button
+- Pause and resume the readings, keep the screen on, and choose a live graph of 2, 5 or 15 minutes
 
 ## Programs
 
@@ -27,7 +29,8 @@ Everything in PC Monitor 19. What you see depends on what your PC reports. A rea
 - End, pause or resume a program, or give it low priority so that others go first
 - Choose several programs at once
 - **Tell me when done**: a notice when a program closes
-- Important parts of Windows are refused
+- The PC page refuses to end or pause important parts of Windows. The app warns first, but a phone can still end them
+- One process at a time, if you want: its number, parent, Python script, graphics memory and connections, with its child processes
 
 ## Power
 
@@ -37,6 +40,7 @@ Everything in PC Monitor 19. What you see depends on what your PC reports. A rea
 ## Games
 
 - Notices games from Steam, Xbox, Epic, GOG, EA, Riot and Ubisoft. Add any other with one switch
+- Asks once about a program that keeps the graphics card busy: is it a game? Every change can be undone
 - Opens the Gaming view by itself when a game starts, if you want that
 - A name and alert levels for each game
 - After a game: play time, highest temperatures and a graph
@@ -48,24 +52,28 @@ Everything in PC Monitor 19. What you see depends on what your PC reports. A rea
 - What changed, in plain words
 - **Cooling check**: the temperature at the same load, now and a month ago
 - **Storage forecast**: when a drive could be full
-- When your PC is busy, hour by hour
+- **Your day**: load per hour, what you played, and a list of events, with graphs of 1, 6 and 24 hours
+- When your PC is busy, hour by hour, and its busiest time in words
 - Electricity used by the processor and graphics card, not the whole PC
 - Games and programs compared
 - Hourly numbers for 90 days and daily ones for about a year
+- Says when there is not enough data yet, and when it will be ready
 - Save as CSV on the PC page
 
 ## Alerts
 
-- **Smart alerts** learn for 7 days what is normal for your PC: hotter than usual, a drive filling up, a program using more and more, a fan that stopped, drive health falling
+- **Smart alerts** learn for 7 days what is normal for your PC (14 for drives): hotter than usual, a drive filling up, a program using more and more, a fan that stopped, drive health falling
 - Each says why, what was running and what can help
-- One alert per problem, and one when it is over
-- **Fewer like this**, few, normal or more, a switch for each kind, quiet hours at night, and a weekly summary
+- Smart alerts: one per problem, and usually one when it is over. Fixed limits repeat every 30 minutes
+- **Fewer like this**, few, normal or more, a switch for each kind, quiet hours at night, and a weekly summary. Fixed limits and a stopped fan still come through in quiet hours
 - **Fixed limits** for processor and graphics temperature, memory and drives
-- On the phone, as a Windows notice, and over [Telegram](GUIDE.md#telegram-messages) if you set it up
+- On the phone, and over [Telegram](GUIDE.md#telegram-messages) if you set it up. Smart alerts also appear as a Windows notice
+- Tap a notification to open its alert. New ones are marked and counted
+- Temperature levels of its own for each phone, with vibration
 
 ## Connection
 
-- Finds the PC by itself. There is nothing to type
+- Finds the PC by itself. There is nothing to type, but you can type an address or PC name if you prefer
 - Pairing with a 6-digit code on both sides, and **Yes** on the PC
 - Encrypted. The phone accepts only the PC it was paired with
 - Each phone has its own key. Rename or remove phones on the PC, up to 10
@@ -93,6 +101,9 @@ Everything in PC Monitor 19. What you see depends on what your PC reports. A rea
 - Every card, reading, program and event opens its details
 - Search with Ctrl+K, and number keys for the pages
 - Decide what phones may do: manage programs, and use power controls
+- A notice when a phone connects
+- The last 24 hours as CSV, and a button that clears the history
+- Facts about the PC, and what is higher or lower than usual
 - Ending or pausing a program there needs **Yes** in a Windows box
 - Troubleshoot: connection checks, and what the helper itself uses
 
@@ -104,4 +115,4 @@ Everything in PC Monitor 19. What you see depends on what your PC reports. A rea
 ## Privacy
 
 - No account, no cloud, no ads, no tracking
-- Readings stay on your PC and your phones
+- Readings stay on your PC and your phones, unless you set up Telegram messages

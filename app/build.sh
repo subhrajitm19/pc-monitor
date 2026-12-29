@@ -38,5 +38,5 @@ zipalign -f 4 obj/unsigned.apk obj/aligned.apk
 apksigner sign --ks "$KEYSTORE" --ks-pass env:KEYSTORE_PASS --out "out/PC Monitor.apk" obj/aligned.apk
 apksigner verify --verbose "out/PC Monitor.apk"
 zipalign -c 4 "out/PC Monitor.apk"
-(cd ../pc-helper && zip -q "../app/out/PC Monitor helper.zip" Install.bat install.ps1 agent.ps1 readers.ps1 trends.ps1 notify.ps1 native.cs lhm-files.txt web.html uninstall.ps1 Inter-OFL.txt)
+(cd ../pc-helper && zip -q "../app/out/PC Monitor helper.zip" Install.bat install.ps1 agent.ps1 readers.ps1 trends.ps1 notify.ps1 native.cs lhm-files.txt web.html uninstall.ps1 Inter-OFL.txt && zip -qj "../app/out/PC Monitor helper.zip" ../LICENSE)
 ls -l out

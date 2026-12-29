@@ -1,3 +1,5 @@
+> 19.0 is the first public version. Older versions were private and cannot be downloaded. Their notes are kept as history.
+
 # PC Monitor 19.0 - tablets, an installer that needs nothing from you, and less work for the PC
 
 Version code 40, version name 19.0. Package unchanged. Update both sides: run Install.bat on the PC, then update the app. Either order works. You do not pair again, and your history, settings and games are kept.
@@ -29,7 +31,6 @@ Good to know
 - The helper now lives in a folder per version inside C:\Program Files\PCMonitorHelper. uninstall.ps1 removes all of it.
 - If phones could connect before and the new version cannot set up encryption, the installer brings the earlier version back.
 - If the PC loses power during an update, run Install.bat again.
-- To go back to 18: run 18's Install.bat, uninstall the app, install 18 and pair once.
 - Tests: `tests/installer/run.sh` and `tests/programs.test.ps1` are new. They use stand-ins for Windows, and PowerShell 7 on Linux. `tests/tablet.cjs` and `tests/phones-same.cjs` are new and use a browser. Version 19.0 is a public beta. It has been tried on one person's Windows 11 PC, phone and tablet. The page that opens after an update was checked only in simulation.
 
 # PC Monitor 18.0 - trends, smart alerts and a connection that comes back by itself

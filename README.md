@@ -39,7 +39,7 @@
 | **Live readings** | Temperatures, load, memory, fans, power, drives and network, every second |
 | **The reason behind it** | Tap a card to see which programs are responsible, with a graph and every reading |
 | **Trends** | A day, week or month against the one before, a cooling check, and when a drive could be full |
-| **Smart alerts** | Learns for 7 days what is normal for your PC, then says what is not, why, and what can help |
+| **Smart alerts** | Learns for 7 days what is normal for your PC (14 for drives filling up), then says what is not, why, and what can help |
 | **Games** | Notices when a game starts and shows six large readings. It only watches |
 | **At home and away** | Home Wi-Fi, and [Tailscale](docs/TAILSCALE.md) when you are out. The app switches by itself |
 | **Control** | End, pause or slow down a program. Sleep, restart or shut down the PC |
@@ -55,9 +55,9 @@ The complete list is in [All features](docs/FEATURES.md).
 
 You need a **Windows 11** PC with administrator rights, and a phone or tablet with **Android 7.0 or newer**, on the same Wi-Fi.
 
-1. **PC.** Download `PC-Monitor-helper-….zip` from [Releases](https://github.com/subhrajitm19/pc-monitor/releases), choose **Extract all**, and double-click `Install.bat` in the extracted folder. Choose **Yes** when Windows asks. The window does the rest and closes by itself.
+1. **PC.** Download `PC-Monitor-helper-….zip` (under **Assets**, not **Source code**) from [Releases](https://github.com/subhrajitm19/pc-monitor/releases), choose **Extract all**, and double-click `Install.bat` in the extracted folder. Choose **Yes** when Windows asks. The window does the rest and closes by itself.
 2. **Phone.** Download `PC-Monitor-….apk` from [Releases](https://github.com/subhrajitm19/pc-monitor/releases) and open it. Android asks you to allow installing from that app.
-3. **Pair.** Open PC Monitor and tap **Find my PC**. The phone and the PC show a 6-digit code. If they are the same, tap **Codes match** on the phone, then click **Yes** on the PC.
+3. **Pair.** On the PC page that opened, choose **This is my home network** if it is listed, but only at home. Then open PC Monitor and tap **Find my PC**. The phone and the PC show a 6-digit code. If they are the same, tap **Codes match** on the phone, then click **Yes** on the PC.
 
 Pictures, download checks and what to do when something is blocked: [step by step](docs/INSTALL.md).
 
@@ -68,7 +68,7 @@ Pictures, download checks and what to do when something is blocked: [step by ste
 - **Windows or Android may warn you.** The app is not from the Play Store, and the helper is not signed with a paid certificate. Download only from this repository's Releases page and [check the file](docs/INSTALL.md#check-your-downloads).
 - **Never forward its ports on your router.** To use it away from home, use [Tailscale](#away-from-home-with-tailscale).
 - **Processor temperature and fan speeds may need a driver.** [PawnIO](https://pawnio.eu) is separate and optional, and the PC page offers it.
-- **Anyone who can sign in to your PC** can open the PC page and read recent history. See [Known issues](#known-issues).
+- **Anyone who can sign in to your PC**, also without administrator rights, can open the PC page, read recent history, pair a phone and change what phones may do. See [Known issues](#known-issues).
 
 ## Away from home, with Tailscale
 
@@ -89,13 +89,13 @@ flowchart LR
   D["Browser on the PC"] -- "This PC only" --> B
 ```
 
-The helper reads the sensors and gives readings only to paired phones. Your readings stay on your PC and your phones. There is no server of ours in between. The helper contacts others only to download the sensor library during setup, or if you set up Telegram messages yourself.
+The helper reads the sensors and gives readings only to paired phones. Your readings stay on your PC and your phones. There is no server of ours in between. The helper goes online only to download the sensor library during setup, to install PawnIO if you choose that, and to send Telegram messages if you set them up.
 
 ## Known issues
 
 - **Every Windows account on the PC can read** recent readings and the log of ended programs and power actions. Phone keys, trends and games are protected.
 - Quiet hours (23:00 to 08:00) can be switched on and off, but their times cannot be changed on a screen yet.
-- Alerts reach the phone up to about 15 minutes late while the app is closed.
+- While the app is closed, it checks for alerts about every 15 minutes. Android may make that longer.
 - Windows 10 has not been tried.
 
 The full list is in [Known issues](docs/KNOWN-ISSUES.md).

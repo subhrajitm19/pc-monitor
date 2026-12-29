@@ -8,6 +8,7 @@ Look first at the PC page, **Settings > Troubleshoot**. It checks the connection
 |---|---|
 | "Extract the ZIP first" | Right-click the ZIP, choose **Extract all**, and open `Install.bat` in the new folder. |
 | "Windows protected your PC" | [Check your download](INSTALL.md#check-your-downloads), then **More info** and **Run anyway**. |
+| Blocked, without **Run anyway** | See [Set up the PC](INSTALL.md#1-set-up-the-pc) about Smart App Control. |
 | "Windows stopped the setup before it began" | Security software or a company rule blocks scripts. On a work PC, ask who manages it. |
 | "The sensor library could not be downloaded" | Check the internet connection and choose **Retry**. |
 | "The helper did not start" | Restart the PC and run `Install.bat` again. |
@@ -42,7 +43,7 @@ The setup writes what it did to `C:\Program Files\PCMonitorHelper\install.log`.
 - **No processor temperature or fans:** install PawnIO from the PC page and restart the PC. Some PCs do not report them.
 - **No graphics card readings:** update its driver.
 - **Trends are empty:** they fill in while the PC is on. A comparison needs both periods.
-- **No smart alerts:** learning takes 7 days on which the PC was on for an hour or more.
+- **No smart alerts:** learning takes 7 days on which the PC was on for an hour or more, and 14 for the drive forecast.
 - **No notifications:** switch on **Notify me about alerts** in the app, allow notifications in Android, and take PC Monitor out of battery saving.
 
 ## Still stuck?

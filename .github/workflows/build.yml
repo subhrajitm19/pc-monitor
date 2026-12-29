@@ -1,6 +1,7 @@
 name: build
 on:
   push:
+    branches: [main]
   pull_request:
 permissions:
   contents: read
@@ -8,11 +9,11 @@ jobs:
   apk:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: sudo apt-get update && sudo apt-get install -y aapt dalvik-exchange zipalign apksigner android-sdk-platform-23 default-jdk-headless zip
       - run: bash app/build.sh
       # A test build, signed with a throwaway key. Do not publish it as a release.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: pc-monitor-test-build
           path: app/out/
@@ -23,7 +24,7 @@ jobs:
     env:
       CHROMIUM_PATH: /usr/bin/google-chrome
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: npm install --no-save --ignore-scripts playwright@1.56.1
       - run: cd app && python3 build_ui.py
       - run: node tests/ui-smoke.cjs

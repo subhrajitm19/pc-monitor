@@ -8,7 +8,7 @@ The monitoring software below is downloaded separately, not included. The Inter 
 | [PawnIO](https://pawnio.eu) | Kernel driver for CPU and motherboard sensors. Installed only if you agree. | See its own project. |
 | [Tailscale](https://tailscale.com) | Optional. The helper runs its `status` command if it is installed. | See Tailscale's terms. |
 
-If you ever put LibreHardwareMonitor's files inside your own release, include its licence and notices with them.
+LibreHardwareMonitor's files are not part of our downloads.
 
 
 ## Bundled font

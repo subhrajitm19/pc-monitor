@@ -37,7 +37,7 @@ body:
     id: windows
     attributes:
       label: Windows version, processor and graphics card
-      placeholder: Windows 11 25H2, Ryzen 7 5700X3D, Radeon RX 6600
+      placeholder: Windows 11 25H2, Core i5-13400, GeForce RTX 4060
     validations: {required: true}
   - type: input
     id: phone

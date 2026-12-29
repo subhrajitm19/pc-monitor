@@ -53,7 +53,7 @@ The complete list is in [All features](docs/FEATURES.md).
 
 ## Install
 
-You need a **Windows 11** PC with administrator rights, and a phone or tablet with **Android 7.0 or newer**, on the same Wi-Fi.
+You need a **Windows 11** PC with administrator rights, and a phone or tablet with **Android 7.0 or newer**, on the same home network. The PC may use a cable.
 
 1. **PC.** Download `PC-Monitor-helper-….zip` (under **Assets**, not **Source code**) from [Releases](https://github.com/subhrajitm19/pc-monitor/releases), choose **Extract all**, and double-click `Install.bat` in the extracted folder. Choose **Yes** when Windows asks. The window does the rest and closes by itself.
 2. **Phone.** Download `PC-Monitor-….apk` from [Releases](https://github.com/subhrajitm19/pc-monitor/releases) and open it. Android asks you to allow installing from that app.
@@ -102,7 +102,7 @@ The full list is in [Known issues](docs/KNOWN-ISSUES.md).
 
 ## Update or remove
 
-**Update:** run the new `Install.bat`, then open the new APK and choose **Update**. Phones stay paired, and history and settings are kept.
+**Update:** PC Monitor does not check for new versions, so look at [Releases](https://github.com/subhrajitm19/pc-monitor/releases) now and then. Run the new `Install.bat`, then open the new APK and choose **Update**. Phones stay paired, and history and settings are kept.
 **Remove:** see [Remove PC Monitor](docs/INSTALL.md#remove-pc-monitor).
 
 ## Help and contributing

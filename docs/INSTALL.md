@@ -91,6 +91,8 @@ With the Android SDK you can see it with `apksigner verify --print-certs PC-Moni
 
 ## Update
 
+PC Monitor does not tell you about new versions. To hear about them, sign in to GitHub, open the [repository](https://github.com/subhrajitm19/pc-monitor) and choose **Watch > Custom > Releases**. Or look at [Releases](https://github.com/subhrajitm19/pc-monitor/releases) now and then.
+
 1. Download the new helper ZIP, extract it and run `Install.bat`.
 2. Open the new APK and choose **Update**. Do not uninstall first.
 

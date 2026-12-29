@@ -2,7 +2,7 @@
 
 ## Report a problem
 
-Please do not open a public issue for a security problem. Use **Report a vulnerability** under the Security tab of this repository.
+Please do not open a public issue for a security problem. Use [Report a vulnerability](https://github.com/subhrajitm19/pc-monitor/security/advisories/new), also found under the Security tab of this repository. You need a GitHub account.
 
 This is a one-person project. Reports are read and answered as time allows, and fixes go into the newest version only.
 
@@ -17,7 +17,7 @@ This is a one-person project. Reports are read and answered as time allows, and 
 - **Remove** on the PC page ends one phone's access at its next request. **Remove all phones** ends it for all. The certificate stays the same.
 - Up to 10 phones can be paired.
 - While games are noticed (the standard), every paired phone can see which game is running, its play time and the last session, and can change the list of games, their names and their alert levels. The PC keeps the games and the last 20 sessions in a folder only administrators can open, and shows them on its settings page. **Clear** in Activity erases the sessions. Switching Games off on the PC turns it off for every phone. A phone can also switch it on or off for all, unless it was switched off on the PC.
-- For 30 days after an update from 16.1 or older, apps that are not updated can still connect the old way: signed, but **not encrypted**, with one key they all share. That ends early when you press **Finish now** or remove any phone. A new install never allows it.
+- Only for private versions from before this beta: for 30 days after an update from a version older than 16.5, apps that are not updated can still connect the old way: signed, but **not encrypted**, with one key they all share. That ends early when you press **Finish now** or remove any phone. A new install never allows it.
 - Not protected against: someone with administrator rights on the PC, anyone signed in to the PC opening the settings page, someone using your unlocked phone, and confirming without comparing the codes.
 - The installer opens the encrypted port only to the local subnet on Private networks and to the Tailscale adapter. **Never forward these ports on your router.** Security software that inspects HTTPS replaces the certificate, and then the phone refuses to connect: exclude the PC Monitor port there.
 

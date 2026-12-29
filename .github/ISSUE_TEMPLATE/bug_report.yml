@@ -31,7 +31,8 @@ body:
     id: version
     attributes:
       label: PC Monitor version
-      placeholder: "19.0"
+      description: "The number in the name of the file you downloaded. Or on the phone: Android Settings > Apps > PC Monitor, at the bottom."
+      placeholder: "19.0 beta 1"
     validations: {required: true}
   - type: input
     id: windows

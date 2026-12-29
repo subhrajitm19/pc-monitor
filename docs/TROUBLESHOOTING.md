@@ -12,6 +12,7 @@ Look first at the PC page, **Settings > Troubleshoot**. It checks the connection
 | "Windows stopped the setup before it began" | Security software or a company rule blocks scripts. On a work PC, ask who manages it. |
 | "The sensor library could not be downloaded" | Check the internet connection and choose **Retry**. |
 | "The helper did not start" | Restart the PC and run `Install.bat` again. |
+| Setup finished, but no page opened | Double-click **PC Monitor settings** on the desktop, or open http://localhost:8086 on the PC. |
 | No icon near the clock | Sign out of Windows and in again. |
 
 The setup writes what it did to `C:\Program Files\PCMonitorHelper\install.log`.
@@ -28,7 +29,7 @@ The setup writes what it did to `C:\Program Files\PCMonitorHelper\install.log`.
 
 | What the app says | What to do |
 |---|---|
-| **No PC found** | Is the PC awake, has `Install.bat` been run, and are both on the same Wi-Fi? Leave guest networks. On the PC page, look for **This is my home network**. |
+| **No PC found** | Is the PC awake, has `Install.bat` been run, and are both on the same home network (the PC may use a cable)? Leave guest networks. On the PC page, look for **This is my home network**. |
 | **No answer on your PC** | Unlock the PC, try again and click **Yes** within 60 seconds. |
 | **Your PC could not ask you** | Unlock the PC and sign in to Windows. |
 | **Your PC said no** | Wait a minute and try again. |
@@ -48,4 +49,4 @@ The setup writes what it did to `C:\Program Files\PCMonitorHelper\install.log`.
 
 ## Still stuck?
 
-[Open an issue](https://github.com/subhrajitm19/pc-monitor/issues/new/choose) with your PC Monitor version, Windows version, phone and Android version, and what you see. Before you attach `install.log` or a picture, check it for names you do not want to share.
+[Open an issue](https://github.com/subhrajitm19/pc-monitor/issues/new/choose) with your PC Monitor version (the number in the name of the file you downloaded), Windows version, phone and Android version, and what you see. Before you attach `install.log` or a picture, check it for names you do not want to share.

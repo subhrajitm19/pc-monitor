@@ -5,7 +5,7 @@ The monitoring software below is downloaded separately, not included. The Inter 
 | Software | Used for | Licence |
 |---|---|---|
 | [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 0.9.6 | Reading sensors. `install.ps1` downloads it from the official release and checks its SHA-256. | [MPL 2.0](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/blob/master/LICENSE). Some parts have other licences, listed in that repository. |
-| [PawnIO](https://pawnio.eu) | Kernel driver for CPU and motherboard sensors. Installed only if you agree. | See its own project. |
+| [PawnIO](https://pawnio.eu) | Kernel driver for CPU and motherboard sensors. Installed only if you agree. | GPL-2.0, see [its own project](https://github.com/namazso/PawnIO). Not included in PC Monitor. |
 | [Tailscale](https://tailscale.com) | Optional. The helper runs its `status` command if it is installed. | See Tailscale's terms. |
 
 LibreHardwareMonitor's files are not part of our downloads.
